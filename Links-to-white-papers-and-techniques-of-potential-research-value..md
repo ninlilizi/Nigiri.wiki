@@ -1,4 +1,6 @@
 
+[Implementing Sparse Voxel Octree](https://github.com/otaku690/SparseVoxelOctree/blob/master/doc/cis565paper.pdf)
+
 [Building an Efficient Hash Table on the GPU](https://www.researchgate.net/publication/211178395_Building_an_Efficient_Hash_Table_on_the_GPU)
 
 
