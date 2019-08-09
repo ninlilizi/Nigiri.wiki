@@ -4,7 +4,7 @@
 [Building an Efficient Hash Table on the GPU](https://www.researchgate.net/publication/211178395_Building_an_Efficient_Hash_Table_on_the_GPU)
 
 ### Morton encoding.
-[Jeroen Baert - Morton encoding/decoding through bit interleaving: Implementations](https://www.forceflow.be/2013/10/07/morton-encodingdecoding-through-bit-interleaving-implementations/)
+[Jeroen Baert - Morton encoding/decoding through bit interleaving: Implementations](https://www.forceflow.be/2013/10/07/morton-encodingdecoding-through-bit-interleaving-implementations/)  
 [Asger Hoedt - Morton Codes](http://asgerhoedt.dk/?p=276)
 
 [Oracle - Spatial Sorting of Data via Morton Key](https://spatialdbadvisor.com/oracle_spatial_tips_tricks/138/spatial-sorting-of-data-via-morton-key)
