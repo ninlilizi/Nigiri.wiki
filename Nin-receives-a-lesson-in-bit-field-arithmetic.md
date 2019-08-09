@@ -520,3 +520,10 @@ I hope that drives the message home...
  
 **Ninlilizi**01/12/2018
 I'm saving this entire conversation to refer to during a less brain foggy moment
+
+
+**neoshaman**01/12/2018
+anyway just in case you want to deepen the bit fu : 
+[https://bisqwit.iki.fi/story/howto/bitmath/](https://bisqwit.iki.fi/story/howto/bitmath/)
+[http://graphics.stanford.edu/~seander/bithacks.html](http://graphics.stanford.edu/~seander/bithacks.html)
+2 links full of awesome bit tricks
