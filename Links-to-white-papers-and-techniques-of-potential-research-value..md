@@ -15,6 +15,9 @@
 
 [Oracle - Spatial Sorting of Data via Morton Key](https://spatialdbadvisor.com/oracle_spatial_tips_tricks/138/spatial-sorting-of-data-via-morton-key)
 
+### Cuckoo hashing
+[Building an Efficient Hash Table on the GPU](https://www.researchgate.net/publication/211178395_Building_an_Efficient_Hash_Table_on_the_GPU)
+
 ### Unity
 [Digital Dragons - Leveraging Ray Tracing Hardware Acceleration In Unity](https://auzaiffe.files.wordpress.com/2019/05/digital-dragons-leveraging-ray-tracing-hardware-acceleration-in-unity.pdf)
 
