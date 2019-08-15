@@ -3,6 +3,12 @@
 
 [Building an Efficient Hash Table on the GPU](https://www.researchgate.net/publication/211178395_Building_an_Efficient_Hash_Table_on_the_GPU)
 
+[Out-Of-Core construction of Sparse Voxel Octrees](https://www.forceflow.be/2012/07/24/out-of-core-construction-of-sparse-voxel-octrees/)  
+
+[An Adaptive, Hybrid Data Structure for Sparse Volume Data on the GPU](https://publik.tuwien.ac.at/files/publik_252621.pdf)
+
+[SPGrid: A Sparse Paged Grid structure applied to adaptive smoke simulation](http://pages.cs.wisc.edu/~sifakis/papers/SPGrid.pdf)
+
 ### Morton encoding.
 [Jeroen Baert - Morton encoding/decoding through bit interleaving: Implementations](https://www.forceflow.be/2013/10/07/morton-encodingdecoding-through-bit-interleaving-implementations/)  
 [Asger Hoedt - Morton Codes](http://asgerhoedt.dk/?p=276)
