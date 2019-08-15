@@ -11,3 +11,6 @@
 
 ### Nvidia
 [Efficient Sparse Voxel Octrees](https://www.nvidia.com/docs/IO/88889/laine2010i3d_paper.pdf)
+
+### DDGI
+[morgan3d - Part 3: DDGI Overview](https://morgan3d.github.io/articles/2019-04-01-ddgi/overview.html)
