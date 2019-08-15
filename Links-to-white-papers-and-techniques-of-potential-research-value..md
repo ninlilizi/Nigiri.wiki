@@ -7,6 +7,8 @@
 
 [SPGrid: A Sparse Paged Grid structure applied to adaptive smoke simulation](http://pages.cs.wisc.edu/~sifakis/papers/SPGrid.pdf)
 
+[GDC talk: Scalable Real-Time Global Illumination for Large Scenes](https://enlisted.net/en/news/show/25-gdc-talk-scalable-real-time-global-illumination-for-large-scenes-en/#!/)
+
 ### Morton encoding.
 [Jeroen Baert - Morton encoding/decoding through bit interleaving: Implementations](https://www.forceflow.be/2013/10/07/morton-encodingdecoding-through-bit-interleaving-implementations/)  
 [Asger Hoedt - Morton Codes](http://asgerhoedt.dk/?p=276)
