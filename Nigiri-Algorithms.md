@@ -3,5 +3,7 @@
 
 
 ### Linear, cache-coherent octree construction
-
+Algorithm  
 ![Linear, cache-coherent octree construction](https://nkli.net/Files/Nigiri/Images/Octree%20building%20process.png)
+Datastructure  
+![Datastructure](https://nkli.net/Files/Nigiri/Images/Octree%20building%20structure.png)
