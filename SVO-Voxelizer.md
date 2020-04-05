@@ -43,6 +43,6 @@ Scripts/NKLI.Nigiri.Helpers.cs
 Resources/NKLI_Nigiri_SVOVoxelizer.compute  
 Resources/NKLI_Nigiri_SVOVoxelizer_Functions.cginc  
 Resources/NKLI_Nigiri_SVOSplitter.compute  
-Resources/NKLI_Nigiri_SVOMipmapper.compute
+Resources/NKLI_Nigiri_SVOMipmapper.compute  
 Resources/NKLI_Nigiri_SVONode.cginc  
 Resources/NKLI_Nigiri_MortonOrder2D.cginc  
