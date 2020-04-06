@@ -1,6 +1,7 @@
 ## Downloading  
 ### HTTP  
-Download latest release package from the [Releases page](https://github.com/ninlilizi/Nigiri/releases)
+Download latest release package from the [Releases page](https://github.com/ninlilizi/Nigiri/releases).  
+Import the .unitypackage file the normal way.
 ### Git  
 Due to the limited repository size and Githubs latest LFS policies. This project depends on multiple sub-repositories to store all required assets. As such, a slightly different command (If using the Git console) or process than you may be normally accustomed is required to correctly fetch the asset.  
 
