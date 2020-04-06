@@ -30,14 +30,13 @@
 ### Variables
 **attached_camera** - _Main camera_  
 **max_depth** - _Default max depth of the tree_  
-**max_nodes** - _Maximum nodes to store [Calculate VRAM as: (_max_nodes_ * 16)Bytes]_  
+**max_nodes** - _Maximum nodes to store [Calculate VRAM as: (_max_nodes_ * 16Bytes)]_  
 **mipmap_queue_length** - _Starting size of mipmap queue [Recommend: RenderTex(width * height)]_  
 **emmissive_intensity** - _Emissive lighting intensity_  
 **shadow_strength** - _Strength of shadows_  
 **occlusion_gain** - _Ambiant occlusion gain_  
 **gi_area_world_size** - _World space axis length of GI area_  
 
-## API  
 ### Properties  (Read-Only)  
 NKLI.Nigiri.SVO.Tree.**MaxDepth** _- Default, max tree depth_  
 NKLI.Nigiri.SVO.Tree.**RAM_Usage** _- Estimation of allocated RAM_  
@@ -51,6 +50,22 @@ NKLI.Nigiri.SVO.Tree.**SplitQueueSparseCount** _- Number of node splits waiting 
 NKLI.Nigiri.SVO.Tree.**MipmapQueueSparseCount** _- Number of mipmaps waiting to be processed_  
 NKLI.Nigiri.SVO.Tree.**AbleToSplit** _- Are there nodes waiting to be processed?_  
 NKLI.Nigiri.SVO.Tree.**AbleToMipmap** _- Are there mipmaps waiting to be processed?_  
+NKLI.Nigiri.SVO.Voxelizer.**SVO_Tree** _- Bound SVO Tree_  
+NKLI.Nigiri.SVO.Voxelizer.**Emissive_Intensity** _- Emissive lighting intensity_  
+NKLI.Nigiri.SVO.Voxelizer.**Shadow_Strength** _- Strength of shadows_  
+NKLI.Nigiri.SVO.Voxelizer.**Occlusion_Gain** _- Ambiant occlusion gain_  
+NKLI.Nigiri.SVO.Voxelizer.**GI_Area_Size** _- World space axis length of GI area_  
+
+## API 
+NKLI.Nigiri.SVO.Voxelizer.**UpdateParameters**(_emissiveIntensity_, _shadowStrength_, _occlusionGain_)
+* Updates voxelisation parameters  
+
+NKLI.Nigiri.SVO.Voxelizer.**VoxelizeScene**(sampleCount, positionTexture, lightingTexture, lightingTexture2, maskBuffer)  
+* Voxelisae scene using the input render textures and mask buffer  
+
+NKLI.Nigiri.SVO.Voxelizer.**SplitNodes()**  
+* Processes the node split queue  
+
 
 ## Required files  
 
