@@ -59,14 +59,20 @@ NKLI.Nigiri.SVO.Voxelizer.**GI_Area_Size** _- World space axis length of GI area
 ## API 
 NKLI.Nigiri.SVO.Voxelizer.**UpdateParameters**(_emissiveIntensity_, _shadowStrength_, _occlusionGain_)
 * Updates voxelisation parameters  
-
+***
 NKLI.Nigiri.SVO.Voxelizer.**VoxelizeScene**(sampleCount, positionTexture, lightingTexture, lightingTexture2, maskBuffer)  
-* Voxelisae scene using the input render textures and mask buffer  
-
-NKLI.Nigiri.SVO.Voxelizer.**SplitNodes()**  
+* Voxelise scene using the input render textures and mask buffer  
+***
+NKLI.Nigiri.SVO.Voxelizer.**SplitNodes**()  
 * Processes the node split queue  
-
-
+***
+NKLI.Nigiri.SVO.Tree.**SetSplitQueue**(_splitQueue)  
+* Submit custom split queue  
+**_splitQueue** _- Byte array of uint32 offset values. Position zero denotes number of items_  
+***
+NKLI.Nigiri.SVO.Tree.**SetMipMapQueue**(_mipmapQueue)  
+* Submit custom mipmap queue  
+**_mipmapQueue** _- Byte array of uint32 offset values. Position zero denotes number of items_  
 ## Required files  
 
 ### C#  
