@@ -9,5 +9,9 @@ Due to the limited repository size and Githubs latest LFS policies. This project
 
 If using third-party Git clients or tools. Then please consult their documentation for the correct process to checkout a project including its sub-module tree.  
 
-## Setting up your project  
+## Setting up  
+### Your project  
 Linear colourspace. Deferred camera
+
+### Your scene  
+Attach script to main directional light. Explain Unity shadow map requirements.
