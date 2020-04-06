@@ -24,7 +24,8 @@ Hardware features include
 * Specific Render Texture formats  
 
 ### Virtual Reality headsets  
-Known to work with all available headsets.
+Supports Single Pass Stereo Rendering.  
+Instanced Stereo Rendering support is planned in the future.  
 
 # Documentation  
 [**Getting started**](https://github.com/ninlilizi/Nigiri/wiki/Getting-started)  
