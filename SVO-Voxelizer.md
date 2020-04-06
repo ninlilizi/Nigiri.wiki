@@ -45,6 +45,7 @@ Scripts/NKLI.Nigiri.SVO.Helpers.cs
 Scripts/NKLI.Nigiri.SVO.SVONode.cs  
 Scripts/NKLI.Nigiri.SVO.Voxelizer.cs  
 Scripts/NKLI.Nigiri.Helpers.cs  
+Scripts/NKLI.Nigiri.Tools.MainThreadDispatcher.cs  
 
 ### Shaders 
 Resources/NKLI_Nigiri_SVOVoxelizer.compute  
