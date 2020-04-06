@@ -4,3 +4,5 @@
 * Auto performance tuning
 * Raytraced shadows
 * Raytraced reflections
+* LOD biased octree depth searching
+* Dynamic branch pruning and re-allocation
