@@ -23,6 +23,9 @@ Hardware features include
 * Compute Shaders
 * Specific Render Texture formats  
 
+### Virtual Reality headsets  
+Known to work with all available headsets.
+
 # Documentation  
 [**Getting started**](https://github.com/ninlilizi/Nigiri/wiki/Getting-started)  
 How to download Nigiri and correctly setup both your project and scene.
