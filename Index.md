@@ -12,7 +12,7 @@ I may consider LWRP support in the future, but as see no likely future need for 
 I am unable to support Mac, even if I wished to. As I don't have the money to buy such an exotic machine. The few reports I've received of people who have attempted to run on a Mac suggest that adding support would be non-trivial.  
 
 ### CPU  
-Nigiri requires one free CPU core for its worker threads to run efficiently. Please account for this in your game design process and projected system requirements.  
+One free CPU core is required for its worker threads to run efficiently. Please account for this in your game design process and projected system requirements.  
 
 ### GPU
 Modern GPU is required with support for specific features.  
@@ -23,3 +23,6 @@ Hardware features include
 * Compute Shaders
 * Specific Render Texture formats  
 
+# Documentation  
+[**Getting started**](https://github.com/ninlilizi/Nigiri/wiki/Getting-started)  
+How to download Nigiri and correctly setup both your project and scene.
