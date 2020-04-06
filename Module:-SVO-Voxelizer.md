@@ -28,14 +28,14 @@
 > **voxelizer**.SplitNodes();  
 
 ### Variables
-_attached_camera_ - Main camera  
-_max_depth_ - Default max depth of the tree  
-_max_nodes_ - Maximum nodes to store [Calculate VRAM as: (_max_nodes_ * 16)Bytes]  
-_mipmap_queue_length_ - Starting size of mipmap queue [Recommend: RenderTex(width * height)]  
-_emmissive_intensity_ - Emissive lighting intensity  
-_shadow_strength_ - Strength of shadows  
-_occlusion_gain_ - Ambiant occlusion gain  
-_gi_area_world_size_ - World space axis length of GI area  
+**attached_camera** - _Main camera_  
+**max_depth** - _Default max depth of the tree_  
+**max_nodes** - _Maximum nodes to store [Calculate VRAM as: (_max_nodes_ * 16)Bytes]_  
+**mipmap_queue_length** - _Starting size of mipmap queue [Recommend: RenderTex(width * height)]_  
+**emmissive_intensity** - _Emissive lighting intensity_  
+**shadow_strength** - _Strength of shadows_  
+**occlusion_gain** - _Ambiant occlusion gain_  
+**gi_area_world_size** - _World space axis length of GI area_  
 
 ## API  
 ### Properties  (Read-Only)  
@@ -44,7 +44,13 @@ NKLI.Nigiri.SVO.Tree.**RAM_Usage** _- Estimation of allocated RAM_
 NKLI.Nigiri.SVO.Tree.**VRAM_Usage** _- Estimation of allocated VRAM_  
 NKLI.Nigiri.SVO.Tree.**Runtime_Thread_Split** _- Execution time of node split worker thread_  
 NKLI.Nigiri.SVO.Tree.**Runtime_Thread_Mipmap** _- Execution time of node mipmap worker thread_  
-
+NKLI.Nigiri.SVO.Tree.**Buffer_SVO_ByteLength** _- Byte length of SVO buffer_  
+NKLI.Nigiri.SVO.Tree.**SplitQueueMaxLength** _- Current size of split queue buffer_  
+NKLI.Nigiri.SVO.Tree.**MipmapQueueMaxLength** _- Current size of the mipmap queue buffer_  
+NKLI.Nigiri.SVO.Tree.**SplitQueueSparseCount** _- Number of node splits waiting to be processed_  
+NKLI.Nigiri.SVO.Tree.**MipmapQueueSparseCount** _- Number of mipmaps waiting to be processed_  
+NKLI.Nigiri.SVO.Tree.**AbleToSplit** _- Are there nodes waiting to be processed?_  
+NKLI.Nigiri.SVO.Tree.**AbleToMipmap** _- Are there mipmaps waiting to be processed?_  
 
 ## Required files  
 
