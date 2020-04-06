@@ -3,10 +3,10 @@
 ### Instantiation  
 > // Instantiate SVO Tree  
 > **SVO** = ScriptableObject.CreateInstance<NKLI.Nigiri.SVO.Tree>();  
-> **SVO**.Create(_attached_camera_, _max_depth_, _max_nodes_, _split_queue_length_, _mipmap_queue_length_);  
+> **SVO**.Create(_attached_camera_, _max_depth_, _max_nodes_, _mipmap_queue_length_);  
 >
 > // Instantiate voxelizer  
-> **voxelizer** = new NKLI.Nigiri.SVO.Voxelizer(**SVO**, _emmissive_intensity_, _shadow_strength_, _occlusion_gain_, _gi_area_world_size_, _max_depth_);  
+> **voxelizer** = new NKLI.Nigiri.SVO.Voxelizer(**SVO**, _emmissive_intensity_, _shadow_strength_, _occlusion_gain_, _gi_area_world_size_);  
 
 
 ### Destruction  
@@ -27,6 +27,15 @@
 > // Split nodes  
 > **voxelizer**.SplitNodes();  
 
+### Variables
+_attached_camera_ - Main camera  
+_max_depth_ - Default max depth of the tree  
+_max_nodes_ - Maximum nodes to store [Calculate VRAM as: (_max_nodes_ * 16)Bytes]  
+_mipmap_queue_length_ - Starting size of mipmap queue [Recommend: RenderTex(width * height)]  
+_emmissive_intensity_ - Emissive lighting intensity  
+_shadow_strength_ - Strength of shadows  
+_occlusion_gain_ - Ambiant occlusion gain  
+_gi_area_world_size_ - World space axis length of GI area  
 
 ## API  
 ### Properties  (Read-Only)  
