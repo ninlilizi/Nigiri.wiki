@@ -33,8 +33,8 @@
 NKLI.Nigiri.SVO.Tree.**MaxDepth** _- Default, max tree depth_  
 NKLI.Nigiri.SVO.Tree.**RAM_Usage** _- Estimation of allocated RAM_  
 NKLI.Nigiri.SVO.Tree.**VRAM_Usage** _- Estimation of allocated VRAM_  
-NKLI.Nigiri.SVO.Tree.**Execution_Runtime_Thread_NodeSplit** _- Execution time of node split worker thread_  
-NKLI.Nigiri.SVO.Tree.**Execution_Runtime_Thread_NodeMipmap** _- Execution time of node mipmap worker thread_  
+NKLI.Nigiri.SVO.Tree.**Runtime_Thread_NodeSplit** _- Execution time of node split worker thread_  
+NKLI.Nigiri.SVO.Tree.**Runtime_Thread_NodeMipmap** _- Execution time of node mipmap worker thread_  
 
 
 ## Required files  
