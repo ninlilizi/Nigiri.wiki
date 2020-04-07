@@ -12,7 +12,7 @@ If using third-party Git clients or tools. Then please consult their documentati
 
 ## Setting up  
 ### Your project  
-Linear colourspace. Deferred camera
+Linear colourspace. Deferred camera. Allow HDR
 
 ### Your scene  
 Attach script to main directional light. Explain Unity shadow map requirements.
