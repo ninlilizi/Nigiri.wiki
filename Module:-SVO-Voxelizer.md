@@ -69,10 +69,12 @@ NKLI.Nigiri.SVO.Voxelizer.**SplitNodes**()
 NKLI.Nigiri.SVO.Tree.**SetSplitQueue**(_splitQueue)  
 * Submit custom split queue  
 **_splitQueue** _- Byte array of uint32 offset values. Position zero denotes number of items_  
+(Size of array must equal _NKLI.Nigiri.SVO.Tree.SplitQueueMaxLength_)  
 ***
 NKLI.Nigiri.SVO.Tree.**SetMipMapQueue**(_mipmapQueue)  
 * Submit custom mipmap queue  
 **_mipmapQueue** _- Byte array of uint32 offset values. Position zero denotes number of items_  
+(Size of array must equal _NKLI.Nigiri.SVO.Tree.MipmapQueueMaxLength_)  
 ## Required files  
 
 ### C#  
