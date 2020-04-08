@@ -75,6 +75,11 @@ NKLI.Nigiri.SVO.Tree.**SetMipMapQueue**(_mipmapQueue)
 * Submit custom mipmap queue  
 **_mipmapQueue** _- Byte array of uint32 offset values. Position zero denotes number of items_  
 (Size of array must equal _NKLI.Nigiri.SVO.Tree.MipmapQueueMaxLength_)  
+***
+NKLI.Nigiri.SVO.Tree.**ResumeMipmapWorker**()  
+* TODO  
+
+
 ## Required files  
 
 ### C#  
