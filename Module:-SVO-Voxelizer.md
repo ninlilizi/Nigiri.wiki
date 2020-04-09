@@ -88,6 +88,7 @@ NKLI.Nigiri.SVO.Tree.**ResumeMipmapWorker**()
 * Mipmap worker thread automatically suspends when it's finished processing a queue to  
 allow for it's output to be processed by the GPU. Calling this function will signal  
 the thread to look for a new queue to repeat the cycle.  
+_(This is normally handled automatically if using the attached voxelization function)_  
 ***
 NKLI.Nigiri.SVO.Tree.**SuspendWorkers**()  
 * Suspend all worker threads  
