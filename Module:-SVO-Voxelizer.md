@@ -103,17 +103,17 @@ NOTE: Calling NKLI.Nigiri.SVO.Voxelizer.VoxelizeScene() will unfreeze workers au
 ## Required files  
 
 ### C#  
-Scripts/NKLI.Nigiri.SVO.cs  
-Scripts/NKLI.Nigiri.SVO.Helpers.cs  
-Scripts/NKLI.Nigiri.SVO.SVONode.cs  
-Scripts/NKLI.Nigiri.SVO.Voxelizer.cs  
-Scripts/NKLI.Nigiri.Helpers.cs  
-Scripts/NKLI.Nigiri.Tools.MainThreadDispatcher.cs  
+[Scripts/NKLI.Nigiri.SVO.cs](https://github.com/ninlilizi/Nigiri/blob/Experimental---Sparse-Voxel-Octree/Scripts/NKLI.Nigiri.SVO.cs)  
+[Scripts/NKLI.Nigiri.SVO.Helpers.cs](https://github.com/ninlilizi/Nigiri/blob/Experimental---Sparse-Voxel-Octree/Scripts/NKLI.Nigiri.SVO.Helpers.cs)  
+[Scripts/NKLI.Nigiri.SVO.SVONode.cs](https://github.com/ninlilizi/Nigiri/blob/Experimental---Sparse-Voxel-Octree/Scripts/NKLI.Nigiri.SVO.SVONode.cs)  
+[Scripts/NKLI.Nigiri.SVO.Voxelizer.cs](https://github.com/ninlilizi/Nigiri/blob/Experimental---Sparse-Voxel-Octree/Scripts/NKLI.Nigiri.SVO.Voxelizer.cs)  
+[Scripts/NKLI.Nigiri.Helpers.cs](https://github.com/ninlilizi/Nigiri/blob/Experimental---Sparse-Voxel-Octree/Scripts/NKLI.Nigiri.Helpers.cs)  
+[Scripts/NKLI.Nigiri.Tools.MainThreadDispatcher.cs](https://github.com/ninlilizi/Nigiri/blob/Experimental---Sparse-Voxel-Octree/Scripts/NKLI.Nigiri.Tools.MainThreadDispatcher.cs)  
 
 ### Shaders 
-Resources/NKLI_Nigiri_SVOVoxelizer.compute  
-Resources/NKLI_Nigiri_SVOVoxelizer_Functions.cginc  
-Resources/NKLI_Nigiri_SVOSplitter.compute  
-Resources/NKLI_Nigiri_SVOMipmapper.compute  
-Resources/NKLI_Nigiri_SVONode.cginc  
-Resources/NKLI_Nigiri_MortonOrder2D.cginc  
+[Resources/NKLI_Nigiri_SVOVoxelizer.compute](https://github.com/ninlilizi/Nigiri/blob/Experimental---Sparse-Voxel-Octree/Resources/NKLI_Nigiri_SVOVoxelizer.compute)  
+[Resources/NKLI_Nigiri_SVOVoxelizer_Functions.cginc](https://github.com/ninlilizi/Nigiri/blob/Experimental---Sparse-Voxel-Octree/Resources/NKLI_Nigiri_SVOVoxelizer_Functions.cginc)  
+[Resources/NKLI_Nigiri_SVOSplitter.compute](https://github.com/ninlilizi/Nigiri/blob/Experimental---Sparse-Voxel-Octree/Resources/NKLI_Nigiri_SVOSplitter.compute)  
+[Resources/NKLI_Nigiri_SVOMipmapper.compute](https://github.com/ninlilizi/Nigiri/blob/Experimental---Sparse-Voxel-Octree/Resources/NKLI_Nigiri_SVOMipmapper.compute)  
+[Resources/NKLI_Nigiri_SVONode.cginc](https://github.com/ninlilizi/Nigiri/blob/Experimental---Sparse-Voxel-Octree/Resources/NKLI_Nigiri_SVONode.cginc)  
+[Resources/NKLI_Nigiri_MortonOrder2D.cginc](https://github.com/ninlilizi/Nigiri/blob/Experimental---Sparse-Voxel-Octree/Resources/NKLI_Nigiri_MortonOrder2D.cginc)  
