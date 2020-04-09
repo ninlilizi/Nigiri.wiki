@@ -11,8 +11,9 @@ Implemented as a [self-contained module](https://github.com/ninlilizi/Nigiri/wik
   Designed to best leverage the unique qualities of the above SVO builder.  
 
 ## Future, major feature versions.
-* Auto performance tuning
-* Raytraced shadows
-* Raytraced reflections
-* LOD biased octree depth searching
-* Dynamic branch pruning and re-allocation
+* Auto performance tuning.
+* Raytraced shadows.
+* Raytraced reflections.
+* LOD biased octree depth searching.
+* Dynamic branch pruning and re-allocation.  
+* Disk cache and memory streaming.
