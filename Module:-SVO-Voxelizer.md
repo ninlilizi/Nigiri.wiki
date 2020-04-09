@@ -3,7 +3,7 @@
 ### Instantiation  
 > // Instantiate SVO Tree  
 > **SVO** = ScriptableObject.CreateInstance<NKLI.Nigiri.SVO.Tree>();  
-> **SVO**.Create(_attached_camera_, _max_depth_, _max_nodes_, _mipmap_queue_length_);  
+> **SVO**.Create(_attached_camera_, _max_depth_, _max_nodes_);  
 >
 > // Instantiate voxelizer  
 > **voxelizer** = new NKLI.Nigiri.SVO.Voxelizer(**SVO**, _emmissive_intensity_, _shadow_strength_, _occlusion_gain_, _gi_area_world_size_);  
@@ -26,12 +26,14 @@
 >
 > // Split nodes  
 > **voxelizer**.SplitNodes();  
+>
+> // Mipmap nodes  
+> **voxelizer**.MipmapNodes();  
 
 ### Variables
 **attached_camera** - _Main camera_  
 **max_depth** - _Default max depth of the tree_  
 **max_nodes** - _Maximum nodes to store [Calculate VRAM as: (_max_nodes_ * 16Bytes)]_  
-**mipmap_queue_length** - _Starting size of mipmap queue [Recommend: RenderTex(width * height)]_  
 **emmissive_intensity** - _Emissive lighting intensity_  
 **shadow_strength** - _Strength of shadows_  
 **occlusion_gain** - _Ambiant occlusion gain_  
@@ -56,6 +58,9 @@ NKLI.Nigiri.SVO.Voxelizer.**Shadow_Strength** _- Strength of shadows_
 NKLI.Nigiri.SVO.Voxelizer.**Occlusion_Gain** _- Ambiant occlusion gain_  
 NKLI.Nigiri.SVO.Voxelizer.**GI_Area_Size** _- World space axis length of GI area_  
 
+### Properties  (Read-Write)  
+NKLI.Nigiri.SVO.Voxelizer.**Debug_Filtering** _- Enable debug visualisation of mipmap filtering_  
+
 ## API 
 NKLI.Nigiri.SVO.Voxelizer.**UpdateParameters**(_emissiveIntensity_, _shadowStrength_, _occlusionGain_)
 * Updates voxelisation parameters  
@@ -65,6 +70,9 @@ NKLI.Nigiri.SVO.Voxelizer.**VoxelizeScene**(sampleCount, positionTexture, lighti
 ***
 NKLI.Nigiri.SVO.Voxelizer.**SplitNodes**()  
 * Processes the node split queue  
+***
+NKLI.Nigiri.SVO.Voxelizer.**MipmapNodes**()  
+* Processes the node mipmap queue 
 ***
 NKLI.Nigiri.SVO.Tree.**SetSplitQueue**(_splitQueue)  
 * Submit custom split queue  
@@ -77,8 +85,19 @@ NKLI.Nigiri.SVO.Tree.**SetMipMapQueue**(_mipmapQueue)
 (Size of array must equal _NKLI.Nigiri.SVO.Tree.MipmapQueueMaxLength_)  
 ***
 NKLI.Nigiri.SVO.Tree.**ResumeMipmapWorker**()  
-* TODO  
-
+* Mipmap worker thread automatically suspends when it's finished processing a queue to  
+allow for it's output to be processed by the GPU. Calling this function will signal  
+the thread to look for a new queue to repeat the cycle.  
+***
+NKLI.Nigiri.SVO.Tree.**SuspendWorkers**()  
+* Suspend all worker threads  
+This is useful if you want to freeze the SVO for a period to save GPU time  
+NOTE: Calling NKLI.Nigiri.SVO.Voxelizer.VoxelizeScene() will unfreeze workers automatically.  
+***
+NKLI.Nigiri.SVO.Tree.**ResumeWorkers**()  
+* Resume all worker threads  
+This is useful if you want to freeze the SVO for a period to save GPU time  
+NOTE: Calling NKLI.Nigiri.SVO.Voxelizer.VoxelizeScene() will unfreeze workers automatically.  
 
 ## Required files  
 
