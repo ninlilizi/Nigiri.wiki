@@ -1,3 +1,12 @@
+## Features  
+* Multi-threaded.  
+* Asynchronous GPU operations.  
+* Progressive tree construction with priority-based triage.  
+* Progressive mip filtering, organised into waves for efficiency.  
+* Performant: Less than 4% GPU utilization on an RTX2080S.  
+* Auto-CPU usage scaling. Won't get in the way of your game logic.  
+* Easy to integrate, instantiable object.  
+
 ## Usage
 
 ### Instantiation  
