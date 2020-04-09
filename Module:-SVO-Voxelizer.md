@@ -22,7 +22,7 @@
 > **voxelizer**.UpdateParameters(_emmissive_intensity_, _shadow_strength_, _occlusion_gain_);
 >
 > // Voxelize scene  
-> **voxelizer**.VoxelizeScene(_sample_count, _position_texture_, _lighting_texture_, _lighting_texture2_, _mask_buffer_);  
+> **voxelizer**.VoxelizeScene(_sample_count, [_position_texture_](https://github.com/ninlilizi/Nigiri/wiki/Resource:-Position-Texture), _lighting_texture_, _lighting_texture2_, _mask_buffer_);  
 >
 > // Split nodes  
 > **voxelizer**.SplitNodes();  
@@ -65,7 +65,7 @@ NKLI.Nigiri.SVO.Voxelizer.**Debug_Filtering** _- Enable debug visualisation of m
 NKLI.Nigiri.SVO.Voxelizer.**UpdateParameters**(_emissiveIntensity_, _shadowStrength_, _occlusionGain_)
 * Updates voxelisation parameters  
 ***
-NKLI.Nigiri.SVO.Voxelizer.**VoxelizeScene**(sampleCount, positionTexture, lightingTexture, lightingTexture2, maskBuffer)  
+NKLI.Nigiri.SVO.Voxelizer.**VoxelizeScene**(sampleCount, [positionTexture](https://github.com/ninlilizi/Nigiri/wiki/Resource:-Position-Texture), lightingTexture, lightingTexture2, maskBuffer)  
 * Voxelise scene using the input render textures and mask buffer  
 ***
 NKLI.Nigiri.SVO.Voxelizer.**SplitNodes**()  
