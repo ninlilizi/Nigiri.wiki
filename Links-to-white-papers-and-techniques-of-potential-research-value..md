@@ -32,3 +32,6 @@ _momentsingraphics.de:_ [Free blue noise textures](http://momentsingraphics.de/B
 
 ### DDGI
 [morgan3d - Part 3: DDGI Overview](https://morgan3d.github.io/articles/2019-04-01-ddgi/overview.html)
+
+### General techniques  
+[Different ways to implement a stack in the shader](https://kosmokleaner.wordpress.com/2014/10/27/different-ways-to-implement-a-stack-in-the-shader/)  
