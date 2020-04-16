@@ -116,6 +116,7 @@ NOTE: Calling NKLI.Nigiri.SVO.Voxelizer.VoxelizeScene() will unfreeze workers au
 [Scripts/NKLI.Nigiri.SVO.Helpers.cs](https://github.com/ninlilizi/Nigiri/blob/Experimental---Sparse-Voxel-Octree/Scripts/NKLI.Nigiri.SVO.Helpers.cs)  
 [Scripts/NKLI.Nigiri.SVO.SVONode.cs](https://github.com/ninlilizi/Nigiri/blob/Experimental---Sparse-Voxel-Octree/Scripts/NKLI.Nigiri.SVO.SVONode.cs)  
 [Scripts/NKLI.Nigiri.SVO.Voxelizer.cs](https://github.com/ninlilizi/Nigiri/blob/Experimental---Sparse-Voxel-Octree/Scripts/NKLI.Nigiri.SVO.Voxelizer.cs)  
+Scripts/NKLI.Nigiri.SVO.TestUnitHooks.cs  
 [Scripts/NKLI.Nigiri.Helpers.cs](https://github.com/ninlilizi/Nigiri/blob/Experimental---Sparse-Voxel-Octree/Scripts/NKLI.Nigiri.Helpers.cs)  
 [Scripts/NKLI.Nigiri.Tools.MainThreadDispatcher.cs](https://github.com/ninlilizi/Nigiri/blob/Experimental---Sparse-Voxel-Octree/Scripts/NKLI.Nigiri.Tools.MainThreadDispatcher.cs)  
 
