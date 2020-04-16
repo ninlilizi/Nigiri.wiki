@@ -31,7 +31,7 @@
 > **voxelizer**.UpdateParameters(_emmissive_intensity_, _shadow_strength_, _occlusion_gain_);
 >
 > // Voxelize scene  
-> **voxelizer**.VoxelizeScene(_sample_count, [_position_texture_](https://github.com/ninlilizi/Nigiri/wiki/Resource:-Position-Texture), _lighting_texture_, _lighting_texture2_, _mask_buffer_);  
+> **voxelizer**.VoxelizeScene(_sample_count, [_position_texture_](https://github.com/ninlilizi/Nigiri/wiki/Resource:-Position-Texture), _lighting_texture_, _mask_buffer_);  
 >
 > // Split nodes  
 > **voxelizer**.SplitNodes();  
@@ -74,7 +74,7 @@ NKLI.Nigiri.SVO.Voxelizer.**Debug_Filtering** _- Enable debug visualisation of m
 NKLI.Nigiri.SVO.Voxelizer.**UpdateParameters**(_emissiveIntensity_, _shadowStrength_, _occlusionGain_)
 * Updates voxelisation parameters  
 ***
-NKLI.Nigiri.SVO.Voxelizer.**VoxelizeScene**(sampleCount, [positionTexture](https://github.com/ninlilizi/Nigiri/wiki/Resource:-Position-Texture), lightingTexture, lightingTexture2, maskBuffer)  
+NKLI.Nigiri.SVO.Voxelizer.**VoxelizeScene**(sampleCount, [positionTexture](https://github.com/ninlilizi/Nigiri/wiki/Resource:-Position-Texture), lightingTexture, maskBuffer)  
 * Voxelise scene using the input render textures and mask buffer  
 ***
 NKLI.Nigiri.SVO.Voxelizer.**SplitNodes**()  
@@ -116,7 +116,7 @@ NOTE: Calling NKLI.Nigiri.SVO.Voxelizer.VoxelizeScene() will unfreeze workers au
 [Scripts/NKLI.Nigiri.SVO.Helpers.cs](https://github.com/ninlilizi/Nigiri/blob/Experimental---Sparse-Voxel-Octree/Scripts/NKLI.Nigiri.SVO.Helpers.cs)  
 [Scripts/NKLI.Nigiri.SVO.SVONode.cs](https://github.com/ninlilizi/Nigiri/blob/Experimental---Sparse-Voxel-Octree/Scripts/NKLI.Nigiri.SVO.SVONode.cs)  
 [Scripts/NKLI.Nigiri.SVO.Voxelizer.cs](https://github.com/ninlilizi/Nigiri/blob/Experimental---Sparse-Voxel-Octree/Scripts/NKLI.Nigiri.SVO.Voxelizer.cs)  
-Scripts/NKLI.Nigiri.SVO.TestUnitHooks.cs  
+[Scripts/NKLI.Nigiri.SVO.TestUnitHooks.cs](https://github.com/ninlilizi/Nigiri/blob/Experimental---Sparse-Voxel-Octree/Scripts/NKLI.Nigiri.SVO.TestUnitHooks.cs)  
 [Scripts/NKLI.Nigiri.Helpers.cs](https://github.com/ninlilizi/Nigiri/blob/Experimental---Sparse-Voxel-Octree/Scripts/NKLI.Nigiri.Helpers.cs)  
 [Scripts/NKLI.Nigiri.Tools.MainThreadDispatcher.cs](https://github.com/ninlilizi/Nigiri/blob/Experimental---Sparse-Voxel-Octree/Scripts/NKLI.Nigiri.Tools.MainThreadDispatcher.cs)  
 
