@@ -6,7 +6,7 @@ As this is intended to become a production-ready asset. And to focus ones time o
 **Nigiri only supports the standard render pipeline**.  
 There are _no current plans to support any of the Scriptable Render Pipelines_.  
 This is due to the consideration that the HDRP is not suitable for production. And likely won't provide the stability required for long term viability of any codebase for many years.  
-I may consider LWRP support in the future, but as see no likely future need for SRP support in my own project. Will not be made as freely accessible as the current code.
+I may consider support in the future, depending on circumstances and success of the project.  
 ## System support.  
 **Nigiri is compatible with Windows 10 and DirectX, only.**  
 I am unable to support Mac, even if I wished to. As I don't have the money to buy such an exotic machine. The few reports I've received of people who have attempted to run on a Mac suggest that adding support would be non-trivial.  
@@ -28,5 +28,5 @@ Supports Single Pass Stereo Rendering.
 Instanced Stereo Rendering support is planned in the future.  
 
 # Documentation  
-[**Getting started**](https://github.com/ninlilizi/Nigiri/wiki/Getting-started)  
+[**Getting started**](https://github.com/ninlilizi/Nigiri/wiki/Doc:-Getting-started)  
 How to download Nigiri and correctly setup both your project and scene.
