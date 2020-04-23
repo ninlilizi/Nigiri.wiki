@@ -35,6 +35,7 @@ out uint32 **isWaitingForMipmap** - _bool, if node requires filtering_
 ***  
 TraversalNode.**Intialize**()  
 * Initializes node  
+_(This is only required if instantiating a node and not writing any values before leaving the function)_  
 ***  
 TraversalNode.**GetRelativeOffset**()  
 * Gets the relative offset  
@@ -43,10 +44,10 @@ TraversalNode.**SetRelativeOffset**(uint value)
 * Sets the relative offset  
 ***  
 TraversalNode.**GetIsFarPTR**()  
-* Returns whethernode is a far pointer  
+* Returns whether node is a far pointer  
 ***  
 TraversalNode.**GetIsWaitingForMipmap**()  
-* Returns whethernode needs mipmapping  
+* Returns whether node needs mipmapping  
 ***  
 TraversalNode.**SetIsWaitingForMipmap**(uint value)  
 * Sets whether node needs mipmapping  
