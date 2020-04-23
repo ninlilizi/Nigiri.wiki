@@ -68,6 +68,5 @@ TraversalNode.**SetOccupancyBitmap**(uint bitmap)
 ### C#  
 [Scripts/NKLI.Nigiri.SVO.TraversalNode.cs](https://github.com/ninlilizi/Nigiri/blob/Experimental---Sparse-Voxel-Octree/Scripts/NKLI.Nigiri.SVO.TraversalNode.cs)  
 
-
 ### Shaders 
 [Resources/NKLI_Nigiri_SVOTraversalNode.cginc](https://github.com/ninlilizi/Nigiri/blob/Experimental---Sparse-Voxel-Octree/Resources/NKLI_Nigiri_SVOTraversalNode.cginc)
