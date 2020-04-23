@@ -109,12 +109,18 @@ NKLI.Nigiri.SVO.Tree.**ResumeWorkers**()
 This is useful if you want to freeze the SVO for a period to save GPU time  
 NOTE: Calling NKLI.Nigiri.SVO.Voxelizer.VoxelizeScene() will unfreeze workers automatically.  
 
+
+## Resources
+* [SVO Traversal Node](https://github.com/ninlilizi/Nigiri/wiki/Resource:-TraversalNode) - Stores the Sparse Octree traversal data.  
+
+
 ## Required files  
 
 ### C#  
 [Scripts/NKLI.Nigiri.SVO.Tree.cs](https://github.com/ninlilizi/Nigiri/blob/Experimental---Sparse-Voxel-Octree/Scripts/NKLI.Nigiri.SVO.Tree.cs)  
 [Scripts/NKLI.Nigiri.SVO.Helpers.cs](https://github.com/ninlilizi/Nigiri/blob/Experimental---Sparse-Voxel-Octree/Scripts/NKLI.Nigiri.SVO.Helpers.cs)  
 [Scripts/NKLI.Nigiri.SVO.SVONode.cs](https://github.com/ninlilizi/Nigiri/blob/Experimental---Sparse-Voxel-Octree/Scripts/NKLI.Nigiri.SVO.SVONode.cs)  
+[Scripts/NKLI.Nigiri.SVO.TraversalNode.cs](https://github.com/ninlilizi/Nigiri/blob/Experimental---Sparse-Voxel-Octree/Scripts/NKLI.Nigiri.SVO.TraversalNode.cs)  
 [Scripts/NKLI.Nigiri.SVO.Voxelizer.cs](https://github.com/ninlilizi/Nigiri/blob/Experimental---Sparse-Voxel-Octree/Scripts/NKLI.Nigiri.SVO.Voxelizer.cs)  
 [Scripts/NKLI.Nigiri.SVO.TestUnitHooks.cs](https://github.com/ninlilizi/Nigiri/blob/Experimental---Sparse-Voxel-Octree/Scripts/NKLI.Nigiri.SVO.TestUnitHooks.cs)  
 [Scripts/NKLI.Nigiri.Helpers.cs](https://github.com/ninlilizi/Nigiri/blob/Experimental---Sparse-Voxel-Octree/Scripts/NKLI.Nigiri.Helpers.cs)  
@@ -126,4 +132,5 @@ NOTE: Calling NKLI.Nigiri.SVO.Voxelizer.VoxelizeScene() will unfreeze workers au
 [Resources/NKLI_Nigiri_SVOSplitter.compute](https://github.com/ninlilizi/Nigiri/blob/Experimental---Sparse-Voxel-Octree/Resources/NKLI_Nigiri_SVOSplitter.compute)  
 [Resources/NKLI_Nigiri_SVOMipmapper.compute](https://github.com/ninlilizi/Nigiri/blob/Experimental---Sparse-Voxel-Octree/Resources/NKLI_Nigiri_SVOMipmapper.compute)  
 [Resources/NKLI_Nigiri_SVONode.cginc](https://github.com/ninlilizi/Nigiri/blob/Experimental---Sparse-Voxel-Octree/Resources/NKLI_Nigiri_SVONode.cginc)  
+[Resources/NKLI_Nigiri_SVOTraversalNode.cginc](https://github.com/ninlilizi/Nigiri/blob/Experimental---Sparse-Voxel-Octree/Resources/NKLI_Nigiri_SVOTraversalNode.cginc)  
 [Resources/NKLI_Nigiri_MortonOrder2D.cginc](https://github.com/ninlilizi/Nigiri/blob/Experimental---Sparse-Voxel-Octree/Resources/NKLI_Nigiri_MortonOrder2D.cginc)  
