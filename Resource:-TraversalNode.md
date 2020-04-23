@@ -58,10 +58,15 @@ TraversalNode.**GetTTL**()
 TraversalNode.**GetOccupancyBit**(int index)  
 * Returns single occupancy bit  
 ***  
+TraversalNode.**GetOccupancyBit**(int index, uint occupancyBitmap)  
+* Returns single occupancy bit  
+*** 
 TraversalNode.**SetOccupancyBitmap**(uint bitmap)  
 * Sets occupancy bitmap  
 ***  
-
+TraversalNode.**GetOccupancyBitmap**()  
+* Gets occupancy bitmap  
+***  
 
 ## Reference files  
 
