@@ -11,7 +11,7 @@
 
 [TOMAS MÖRE: Comparing 3D-Clipmaps and Sparse Voxel Octrees for voxel based conetracing](https://pdfs.semanticscholar.org/e439/9fb514b8770457e8a04df7fa2b67ca1b4a70.pdf)  
 
-[Nvidia Research](https://www.icare3d.org/research/GTC2012_Voxelization_public.pdf)  
+[Nvidia Research - Octree-Based Sparse Voxelization for Real-Time Global Illumination](https://www.icare3d.org/research/GTC2012_Voxelization_public.pdf)  
 
 _blog.tuxedolabs.com:_ [The importance of good noise](http://blog.tuxedolabs.com/2018/12/07/the-importance-of-good-noise.html)  
 _blog.tuxedolabs.com:_ [Screen Space Path Tracing – Diffuse](http://blog.tuxedolabs.com/2018/01/03/screen-space-path-tracing-diffuse.html)  
